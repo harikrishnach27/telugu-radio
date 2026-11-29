@@ -2529,10 +2529,20 @@
       "time": "20:30",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/Visa.mp3",
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=81"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "09 Nov 2026",
+      "time": "19:05",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/hyd-tel-aud-19005.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=82"
     }
   ],
   "next_history_page": {
-    "NSD": 82,
-    "RNU": 82
+    "NSD": 83,
+    "RNU": 83
   }
 }
