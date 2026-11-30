@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "type": "RNU",
+      "title": "Visakhapatnam",
+      "station": "Visakhapatnam",
+      "language": "Telugu",
+      "date": "30 Nov 2026",
+      "time": "20:30",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/Visakhapatnam-17.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=1"
+    },
+    {
       "type": "NSD",
       "title": "Telugu",
       "station": "Telugu",
@@ -2742,7 +2752,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 89,
-    "RNU": 89
+    "NSD": 90,
+    "RNU": 90
   }
 }
