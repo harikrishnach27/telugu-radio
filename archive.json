@@ -832,6 +832,26 @@
     },
     {
       "type": "RNU",
+      "title": "Visakhapatnam",
+      "station": "Visakhapatnam",
+      "language": "Telugu",
+      "date": "25 Nov 2026",
+      "time": "18:10",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/Visakhapatnam-.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=113"
+    },
+    {
+      "type": "RNU",
+      "title": "Hyderabad",
+      "station": "Hyderabad",
+      "language": "Telugu",
+      "date": "25 Nov 2026",
+      "time": "18:10",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/hyd-1810-8.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=113"
+    },
+    {
+      "type": "RNU",
       "title": "Vijayawada",
       "station": "Vijayawada",
       "language": "Telugu",
@@ -3542,7 +3562,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 113,
-    "RNU": 113
+    "NSD": 114,
+    "RNU": 114
   }
 }
