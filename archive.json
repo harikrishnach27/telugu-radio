@@ -3261,6 +3261,16 @@
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=1"
     },
     {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "05 Dec 2026",
+      "time": "07:05",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/tel-0705-1.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=2"
+    },
+    {
       "type": "RNU",
       "title": "Vijayawada",
       "station": "Vijayawada",
@@ -3311,6 +3321,16 @@
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=124"
     },
     {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "04 Nov 2026",
+      "time": "12:30",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/TELUGU-.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=125"
+    },
+    {
       "type": "RNU",
       "title": "Visakhapatnam",
       "station": "Visakhapatnam",
@@ -3339,6 +3359,16 @@
       "time": "19:05",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/hyd-telugu-1905-1.mp3",
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=2"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "04 Dec 2026",
+      "time": "19:05",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/hyd-telugu-1905-1.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=3"
     },
     {
       "type": "RNU",
@@ -3932,7 +3962,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 125,
-    "RNU": 125
+    "NSD": 126,
+    "RNU": 126
   }
 }
