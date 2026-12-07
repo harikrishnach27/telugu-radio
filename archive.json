@@ -3145,6 +3145,26 @@
       "title": "Telugu",
       "station": "Telugu",
       "language": "Telugu",
+      "date": "07 Dec 2026",
+      "time": "07:05",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/telugu0705-1.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=1"
+    },
+    {
+      "type": "RNU",
+      "title": "Vijayawada",
+      "station": "Vijayawada",
+      "language": "Telugu",
+      "date": "07 Dec 2026",
+      "time": "06:45",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/Vijayawada-3.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=1"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
       "date": "06 Nov 2026",
       "time": "20:30",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/vishka-2030.mp3",
@@ -3246,9 +3266,29 @@
       "station": "Telugu",
       "language": "Telugu",
       "date": "06 Dec 2026",
+      "time": "20:30",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/visa.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=2"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "06 Dec 2026",
       "time": "19:05",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/hyd-telugu-1905-3.mp3",
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=1"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "06 Dec 2026",
+      "time": "19:05",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/hyd-telugu-1905-3.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=2"
     },
     {
       "type": "RNU",
@@ -4046,9 +4086,29 @@
       "station": "Telugu",
       "language": "Telugu",
       "date": "02 Nov 2026",
+      "time": "20:30",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/vish-ud-2030.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=140"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "02 Nov 2026",
       "time": "19:05",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/Hyd-1905.mp3",
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=139"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "02 Nov 2026",
+      "time": "19:05",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/Hyd-1905.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=140"
     },
     {
       "type": "NSD",
@@ -4352,7 +4412,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 140,
-    "RNU": 140
+    "NSD": 141,
+    "RNU": 141
   }
 }
