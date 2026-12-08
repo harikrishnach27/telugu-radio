@@ -3102,6 +3102,16 @@
     },
     {
       "type": "RNU",
+      "title": "Hyderabad",
+      "station": "Hyderabad",
+      "language": "Telugu",
+      "date": "08 Dec 2026",
+      "time": "18:10",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/hydra-1.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=1"
+    },
+    {
+      "type": "RNU",
       "title": "Vijayawada",
       "station": "Vijayawada",
       "language": "Telugu",
@@ -3109,6 +3119,16 @@
       "time": "13:20",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/vijay-audio-1.mp3",
       "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=1"
+    },
+    {
+      "type": "RNU",
+      "title": "Vijayawada",
+      "station": "Vijayawada",
+      "language": "Telugu",
+      "date": "08 Dec 2026",
+      "time": "13:20",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/vijay-audio-1.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=3"
     },
     {
       "type": "RNU",
@@ -4772,7 +4792,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 151,
-    "RNU": 151
+    "NSD": 152,
+    "RNU": 152
   }
 }
