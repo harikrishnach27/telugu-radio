@@ -4475,6 +4475,16 @@
       "title": "Telugu",
       "station": "Telugu",
       "language": "Telugu",
+      "date": "01 Nov 2026",
+      "time": "19:05",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/ttelgu.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=147"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
       "date": "01 Dec 2026",
       "time": "20:30",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/vishkhm.mp3",
@@ -4632,7 +4642,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 147,
-    "RNU": 147
+    "NSD": 148,
+    "RNU": 148
   }
 }
