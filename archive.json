@@ -51,6 +51,26 @@
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=160"
     },
     {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "31 Oct 2026",
+      "time": "07:05",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/10/NATIONAL-TELUGU-NEWS-BULLETIN-07-6.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=161"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "30 Oct 2026",
+      "time": "20:30",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/10/VISAKHAPATNAM-3.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=161"
+    },
+    {
       "type": "RNU",
       "title": "Visakhapatnam",
       "station": "Visakhapatnam",
@@ -5062,7 +5082,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 161,
-    "RNU": 161
+    "NSD": 162,
+    "RNU": 162
   }
 }
