@@ -475,6 +475,16 @@
       "title": "Telugu",
       "station": "Telugu",
       "language": "Telugu",
+      "date": "28 Oct 2026",
+      "time": "19:05",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/10/TELUGU.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=178"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
       "date": "28 Nov 2026",
       "time": "20:30",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/VISAKHAPATNAM-9.mp3",
@@ -5492,7 +5502,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 178,
-    "RNU": 178
+    "NSD": 179,
+    "RNU": 179
   }
 }
