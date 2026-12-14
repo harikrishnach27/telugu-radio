@@ -3172,6 +3172,26 @@
     },
     {
       "type": "RNU",
+      "title": "Visakhapatnam",
+      "station": "Visakhapatnam",
+      "language": "Telugu",
+      "date": "14 Dec 2026",
+      "time": "18:10",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/VISAKHAPATNAM-2.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=1"
+    },
+    {
+      "type": "RNU",
+      "title": "Hyderabad",
+      "station": "Hyderabad",
+      "language": "Telugu",
+      "date": "14 Dec 2026",
+      "time": "18:10",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/Hyderabad-5.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=3"
+    },
+    {
+      "type": "RNU",
       "title": "Vijayawada",
       "station": "Vijayawada",
       "language": "Telugu",
@@ -3209,6 +3229,16 @@
       "time": "12:30",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/telugiu1230.mp3",
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=1"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "14 Dec 2026",
+      "time": "12:30",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/telugiu1230.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=2"
     },
     {
       "type": "NSD",
@@ -6122,7 +6152,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 199,
-    "RNU": 199
+    "NSD": 200,
+    "RNU": 200
   }
 }
