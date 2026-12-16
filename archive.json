@@ -201,6 +201,16 @@
       "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=2"
     },
     {
+      "type": "RNU",
+      "title": "Hyderabad",
+      "station": "Hyderabad",
+      "language": "Telugu",
+      "date": "30 Nov 2026",
+      "time": "13:10",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/tel-1310-8.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=211"
+    },
+    {
       "type": "NSD",
       "title": "Telugu",
       "station": "Telugu",
@@ -6462,7 +6472,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 211,
-    "RNU": 211
+    "NSD": 212,
+    "RNU": 212
   }
 }
