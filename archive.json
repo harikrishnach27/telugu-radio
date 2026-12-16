@@ -722,6 +722,16 @@
     },
     {
       "type": "RNU",
+      "title": "हैदराबाद",
+      "station": "हैदराबाद",
+      "language": "Telugu",
+      "date": "28 Nov 2026",
+      "time": "18:10",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/tel-1810.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=1"
+    },
+    {
+      "type": "RNU",
       "title": "Vijayawada",
       "station": "Vijayawada",
       "language": "Telugu",
@@ -1989,6 +1999,16 @@
       "time": "20:30",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/10/vish-ayd-20030.mp3",
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=217"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "23 Oct 2026",
+      "time": "19:05",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/10/tellgu-nsd.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=218"
     },
     {
       "type": "NSD",
@@ -6682,7 +6702,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 218,
-    "RNU": 218
+    "NSD": 219,
+    "RNU": 219
   }
 }
