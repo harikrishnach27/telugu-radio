@@ -2655,6 +2655,16 @@
       "title": "Telugu",
       "station": "Telugu",
       "language": "Telugu",
+      "date": "21 Oct 2026",
+      "time": "07:05",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/10/tel-0705-3.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=241"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
       "date": "21 Nov 2026",
       "time": "20:30",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/11/VISAKHAPATNAM-6.mp3",
@@ -7111,6 +7121,16 @@
       "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=240"
     },
     {
+      "type": "RNU",
+      "title": "Vijayawada",
+      "station": "Vijayawada",
+      "language": "Telugu",
+      "date": "02 Dec 2026",
+      "time": "06:45",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/12/Vijayawada-6.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=241"
+    },
+    {
       "type": "NSD",
       "title": "Telugu",
       "station": "Telugu",
@@ -7382,7 +7402,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 241,
-    "RNU": 241
+    "NSD": 242,
+    "RNU": 242
   }
 }
