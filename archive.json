@@ -3206,6 +3206,16 @@
       "station": "Telugu",
       "language": "Telugu",
       "date": "20 Oct 2026",
+      "time": "20:30",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/10/tel-aid-2030.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=258"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "20 Oct 2026",
       "time": "19:05",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/10/telgu-6.mp3",
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=242"
@@ -8022,7 +8032,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 258,
-    "RNU": 258
+    "NSD": 259,
+    "RNU": 259
   }
 }
