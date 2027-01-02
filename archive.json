@@ -2756,6 +2756,16 @@
       "station": "Telugu",
       "language": "Telugu",
       "date": "23 Oct 2026",
+      "time": "12:30",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/10/telgu-audio-2.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=287"
+    },
+    {
+      "type": "NSD",
+      "title": "Telugu",
+      "station": "Telugu",
+      "language": "Telugu",
+      "date": "23 Oct 2026",
       "time": "07:05",
       "audio_url": "https://newsonair.gov.in/wp-content/uploads/2026/10/NATIONAL-TELUGU-NEWS-BULLETIN-07-4.mp3",
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=225"
@@ -8661,6 +8671,36 @@
       "source_url": "https://newsonair.gov.in/bulletins-category/nsd-audio/?page=145"
     },
     {
+      "type": "RNU",
+      "title": "Visakhapatnam",
+      "station": "Visakhapatnam",
+      "language": "Telugu",
+      "date": "02 Jan 2027",
+      "time": "18:10",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2027/01/vishkhapatnam.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=1"
+    },
+    {
+      "type": "RNU",
+      "title": "Hyderabad",
+      "station": "Hyderabad",
+      "language": "Telugu",
+      "date": "02 Jan 2027",
+      "time": "18:10",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2027/01/hyd-1810.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=1"
+    },
+    {
+      "type": "RNU",
+      "title": "Vijayawada",
+      "station": "Vijayawada",
+      "language": "Telugu",
+      "date": "02 Jan 2027",
+      "time": "13:20",
+      "audio_url": "https://newsonair.gov.in/wp-content/uploads/2027/01/vuhay-audio.mp3",
+      "source_url": "https://newsonair.gov.in/bulletins-category/regional-audio/?page=3"
+    },
+    {
       "type": "NSD",
       "title": "Telugu",
       "station": "Telugu",
@@ -9202,7 +9242,7 @@
     }
   ],
   "next_history_page": {
-    "NSD": 287,
-    "RNU": 287
+    "NSD": 288,
+    "RNU": 288
   }
 }
